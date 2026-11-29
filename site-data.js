@@ -13,7 +13,7 @@ window.SITE = {
     telegram: "mati_tech_official",          // Telegram username, without @
     github: "https://github.com/mati-tech",
     email: "",                                // EDIT: e.g. "hello@mati-tech.info" — hidden while empty
-    academyUrl: "https://education.mati-tech.info",
+    academyUrl: "https://mati-tech-academy-gt2f.onrender.com", // change to https://education.mati-tech.info once that domain points to Render
     city: { en: "Moscow", ru: "Москва" },
   },
 
