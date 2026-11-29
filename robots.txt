@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mati-tech-studio-9qcn.onrender.com/sitemap.xml

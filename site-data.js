@@ -10,6 +10,7 @@
 
 window.SITE = {
   CONFIG: {
+    siteUrl: "https://mati-tech-studio-9qcn.onrender.com", // EDIT: change to https://mati-tech.info once the domain points to Render
     telegram: "mati_tech_official",          // Telegram username, without @
     github: "https://github.com/mati-tech",
     email: "",                                // EDIT: e.g. "hello@mati-tech.info" — hidden while empty
@@ -91,6 +92,9 @@ window.SITE = {
       "brief.for": "for",
       "brief.that": "that",
       "brief.plan": "How we would start",
+      "brief.aria.what": "What you need",
+      "brief.aria.who": "Who it is for",
+      "brief.aria.goal": "What it should do",
       "brief.send": "Send brief on Telegram",
       "brief.copy": "Copy brief",
       "brief.copied": "Brief copied",
@@ -185,6 +189,9 @@ window.SITE = {
       "brief.for": "для",
       "brief.that": "который",
       "brief.plan": "С чего мы начнём",
+      "brief.aria.what": "Что нужно",
+      "brief.aria.who": "Для кого",
+      "brief.aria.goal": "Что должно делать",
       "brief.send": "Отправить в Telegram",
       "brief.copy": "Скопировать",
       "brief.copied": "Скопировано",

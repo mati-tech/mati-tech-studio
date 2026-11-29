@@ -4,9 +4,15 @@ A static, fast site for mati-tech's software services, in English and Russian. N
 
 ## Edit
 
-Everything you will change is in **`site-data.js`**:
+Everything you will change is in **`site-data.js`** (texts, projects, links) and **`src/template.html`** (page structure).
 
-- `CONFIG`: Telegram username, GitHub, email, Academy address
+After editing, run `node tools/prerender.js`. It builds `index.html` (English), `ru/index.html` (Russian), `sitemap.xml` and `robots.txt`, so search engines and Telegram previews see the full page without JavaScript. Render runs it on every deploy too, and the GitHub check fails if you forget.
+
+The share picture is `og.png`; edit `tools/og.html` and run `node tools/og.js` to change it.
+
+In `site-data.js`:
+
+- `CONFIG`: site address (`siteUrl`), Telegram username, GitHub, email, Academy address
 - `PROJECTS`: the "Selected work" list (`show: false` hides one)
 - `TEXT`: every sentence on the page, in `en` and `ru`
 

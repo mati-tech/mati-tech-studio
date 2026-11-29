@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: JavaScript syntax
-        run: node --check app.js && node --check site-data.js
+        run: node --check app.js && node --check site-data.js && node --check tools/prerender.js
       - name: Site data loads and every text key exists in both languages
         run: |
           node -e '
@@ -22,9 +22,11 @@ jobs:
             const missing = en.filter(k => !ru.includes(k)).concat(ru.filter(k => !en.includes(k)));
             if (missing.length) { console.error("Keys missing in one language:", missing); process.exit(1); }
             if (!CONFIG.telegram) { console.error("CONFIG.telegram is empty"); process.exit(1); }
-            const html = require("fs").readFileSync("index.html", "utf8");
+            const html = require("fs").readFileSync("src/template.html", "utf8");
             const used = [...html.matchAll(/data-i18n="([^"]+)"/g)].map(m => m[1]);
             const unknown = used.filter(k => !en.includes(k));
-            if (unknown.length) { console.error("index.html uses unknown text keys:", unknown); process.exit(1); }
+            if (unknown.length) { console.error("src/template.html uses unknown text keys:", unknown); process.exit(1); }
             console.log(`OK: ${en.length} text keys, ${PROJECTS.length} projects`);
           '
+      - name: Generated pages are up to date
+        run: node tools/prerender.js --check

@@ -5,15 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>mati-tech — software built to order</title>
   <meta name="description" content="mati-tech builds websites, mobile apps, Telegram bots, backends and ML models to order. Based in Moscow, working worldwide.">
+  <link rel="canonical" href="https://mati-tech-studio-9qcn.onrender.com/">
+  <link rel="alternate" hreflang="en" href="https://mati-tech-studio-9qcn.onrender.com/">
+  <link rel="alternate" hreflang="ru" href="https://mati-tech-studio-9qcn.onrender.com/ru/">
+  <link rel="alternate" hreflang="x-default" href="https://mati-tech-studio-9qcn.onrender.com/">
   <meta property="og:title" content="mati-tech — software built to order">
-  <meta property="og:description" content="Websites, mobile apps, Telegram bots and backends — planned with you, built in short steps, supported after launch.">
+  <meta property="og:description" content="mati-tech builds websites, mobile apps, Telegram bots, backends and ML models to order. Based in Moscow, working worldwide.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mati-tech-studio-9qcn.onrender.com/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://mati-tech-studio-9qcn.onrender.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"mati-tech","url":"https://mati-tech-studio-9qcn.onrender.com/","description":"mati-tech builds websites, mobile apps, Telegram bots, backends and ML models to order. Based in Moscow, working worldwide.","areaServed":"Worldwide","address":{"@type":"PostalAddress","addressLocality":"Moscow"},"sameAs":["https://github.com/mati-tech","https://t.me/mati_tech_official"]}</script>
   <meta name="theme-color" content="#0F3D33">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F3D33'/%3E%3Crect x='19' y='19' width='7' height='7' fill='%23F4D35E'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -29,8 +40,8 @@
       </nav>
       <div class="top-actions">
         <div class="lang" role="group" aria-label="Language">
-          <button type="button" data-lang="en" aria-pressed="true">EN</button>
-          <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+          <a href="/" hreflang="en" data-lang="en" aria-current="true">EN</a>
+          <a href="/ru/" hreflang="ru" data-lang="ru">RU</a>
         </div>
         <a class="btn btn-small btn-dark tg-link" href="https://t.me/mati_tech_official" data-i18n="nav.cta">Start a project</a>
       </div>
@@ -49,15 +60,15 @@
           <h2 id="brief-title" class="brief-title" data-i18n="brief.title">Describe your project</h2>
           <p class="brief-sentence">
             <span data-i18n="brief.we">We need</span>
-            <label class="pick"><span class="sr" data-i18n="brief.we">We need</span><select id="b-what"></select></label>
+            <span class="pick"><select id="b-what" aria-label="What you need"><option value="site" selected>a website</option><option value="app">a mobile app</option><option value="bot">a Telegram bot</option><option value="api">a backend or API</option><option value="ml">a machine-learning model</option></select></span>
             <span data-i18n="brief.for">for</span>
-            <label class="pick"><span class="sr" data-i18n="brief.for">for</span><select id="b-who"></select></label>
+            <span class="pick"><select id="b-who" aria-label="Who it is for"><option value="biz" selected>my small business</option><option value="startup">my startup</option><option value="org">our organization</option><option value="me">a personal project</option></select></span>
             <span data-i18n="brief.that">that</span>
-            <label class="pick"><span class="sr" data-i18n="brief.that">that</span><select id="b-goal"></select></label>.
+            <span class="pick"><select id="b-goal" aria-label="What it should do"><option value="orders" selected>takes orders</option><option value="show">shows our work</option><option value="clients">manages our clients</option><option value="auto">automates a routine task</option><option value="data">analyzes our data</option></select></span>.
           </p>
           <div class="brief-plan" aria-live="polite">
             <h3 data-i18n="brief.plan">How we would start</h3>
-            <p id="b-stack" class="brief-stack"></p>
+            <p id="b-stack" class="brief-stack">Fast static pages, or a web app with a FastAPI backend when you need accounts and data.</p>
             <ol class="brief-steps">
               <li data-i18n="brief.step1">A 20-minute call to understand the task</li>
               <li data-i18n="brief.step2">A written scope with price and dates</li>
@@ -65,7 +76,7 @@
             </ol>
           </div>
           <div class="brief-actions">
-            <a id="b-send" class="btn btn-yellow" href="https://t.me/mati_tech_official" target="_blank" rel="noopener" data-i18n="brief.send">Send brief on Telegram</a>
+            <a id="b-send" class="btn btn-yellow" href="https://t.me/mati_tech_official?text=Hello%20mati-tech!%20We%20need%20a%20website%20for%20my%20small%20business%20that%20takes%20orders." target="_blank" rel="noopener" data-i18n="brief.send">Send brief on Telegram</a>
             <button id="b-copy" class="btn btn-ghost" type="button" data-i18n="brief.copy">Copy brief</button>
           </div>
         </form>
@@ -95,7 +106,33 @@
           <h2 data-i18n="work.title">Selected work</h2>
           <p data-i18n="work.lead">Products we have designed and built ourselves.</p>
         </div>
-        <ol class="work" id="work-list"></ol>
+        <ol class="work" id="work-list">
+          <li>
+            <div><h3>BTC Forecast</h3><p class="kind">Web app + ML model</p></div>
+            <div><p class="desc">Forecasts the direction of the Bitcoin price for the next hour, 4 hours, day and week.</p><ul class="tags" aria-label="Technologies"><li>Flutter Web</li><li>FastAPI</li><li>PostgreSQL</li><li>Python ML</li></ul></div>
+            <div><a class="code" href="https://github.com/mati-tech/btc-forecast-app" target="_blank" rel="noopener">View code</a></div>
+          </li>
+          <li>
+            <div><h3>BitCollector</h3><p class="kind">Open-source project</p></div>
+            <div><p class="desc">EDIT: one sentence on what BitCollector does and who it is for.</p><ul class="tags" aria-label="Technologies"><li>Python</li></ul></div>
+            <div><a class="code" href="https://github.com/mati-tech" target="_blank" rel="noopener">View code</a></div>
+          </li>
+          <li>
+            <div><h3>Alert Bot</h3><p class="kind">Telegram bot</p></div>
+            <div><p class="desc">EDIT: one sentence on what Alert Bot watches and who gets the alerts.</p><ul class="tags" aria-label="Technologies"><li>Python</li></ul></div>
+            <div><a class="code" href="https://github.com/mati-tech" target="_blank" rel="noopener">View code</a></div>
+          </li>
+          <li>
+            <div><h3>MAS Cake</h3><p class="kind">Mobile app</p></div>
+            <div><p class="desc">A mobile app for a bakery: browse the cakes and place an order from the phone.</p><ul class="tags" aria-label="Technologies"><li>Flutter</li><li>Dart</li></ul></div>
+            <div></div>
+          </li>
+          <li>
+            <div><h3>Afghan students organization</h3><p class="kind">Multilingual website</p></div>
+            <div><p class="desc">Website for a Moscow organization that supports Afghan students: branches, student groups and news.</p><ul class="tags" aria-label="Technologies"><li>Web</li><li>i18n</li></ul></div>
+            <div></div>
+          </li>
+        </ol>
       </div>
     </section>
 
@@ -130,7 +167,7 @@
           <h2 data-i18n="academy.title">Want to build software yourself?</h2>
           <p data-i18n="academy.text">mati-tech Academy teaches the tech industry from scratch: programming, real projects and preparing for your first job. Our best students join studio projects.</p>
         </div>
-        <a class="btn btn-dark" id="academy-link" href="https://education.mati-tech.info" data-i18n="academy.cta">Visit the Academy</a>
+        <a class="btn btn-dark" id="academy-link" href="https://mati-tech-academy-gt2f.onrender.com" data-i18n="academy.cta">Visit the Academy</a>
       </div>
     </section>
 
@@ -168,7 +205,7 @@
     </div>
   </footer>
 
-  <script src="site-data.js"></script>
-  <script src="app.js"></script>
+  <script src="/site-data.js"></script>
+  <script src="/app.js"></script>
 </body>
 </html>
