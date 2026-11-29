@@ -22,9 +22,14 @@ The brief builder at the top makes a ready-made message and opens a Telegram cha
 
 Open `index.html` in a browser.
 
-## Publish (free options)
+## Publish on Render
 
-- **Cloudflare Pages / Netlify:** drag this folder in, then point `mati-tech.info` at it.
-- **GitHub Pages:** push the folder to a repo, turn on Pages, and add the custom domain.
+The repo has a `render.yaml`, so: **New → Blueprint**, pick this repo. Static sites are free on Render and don't sleep.
 
-Unlike the Flutter site, Google and Yandex can read this one, and it loads instantly.
+Or by hand: **New → Static Site**, leave the build command empty (or `echo ok`) and set the publish directory to `.`.
+
+Domain: **Settings → Custom Domains → mati-tech.info** (and `www.mati-tech.info`), then add the DNS records Render shows at your registrar.
+
+Until the Academy has its own domain, set `academyUrl` in `site-data.js` to its `.onrender.com` address.
+
+Google and Yandex can read this site, and it loads instantly, unlike the Flutter version.

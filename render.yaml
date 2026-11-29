@@ -1,0 +1,14 @@
+# Render Blueprint: New → Blueprint → pick this repo. Static sites are free on Render.
+services:
+  - type: web
+    name: mati-tech-studio
+    runtime: static
+    buildCommand: echo "No build step"
+    staticPublishPath: .
+    headers:
+      - path: /*
+        name: X-Frame-Options
+        value: sameorigin
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
