@@ -3,6 +3,7 @@ services:
   - type: web
     name: mati-tech-studio
     runtime: static
+    autoDeployTrigger: checksPass     # deploy only after the GitHub checks pass
     buildCommand: echo "No build step"
     staticPublishPath: .
     headers:
