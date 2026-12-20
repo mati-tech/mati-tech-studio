@@ -1,41 +1,87 @@
 # mati-tech Studio website
 
-A static, fast site for mati-tech's software services, in English and Russian. No build step and no server code.
+A bilingual (English and Russian) static website for the mati-tech software studio. The site uses plain HTML, CSS and JavaScript; a small Node.js prerendering script generates crawlable pages and metadata before deployment.
 
-## Edit
+## How it works
 
-Everything you will change is in **`site-data.js`** (texts, projects, links) and **`src/template.html`** (page structure).
+- `site-data.js` contains the site configuration, project list and all English/Russian text.
+- `src/template.html` defines the shared page structure.
+- `app.js` handles client-side interactions and language switching.
+- `tools/prerender.js` generates the English and Russian HTML pages, `sitemap.xml` and `robots.txt`.
+- `tools/og.js` generates the social-sharing image from `tools/og.html`.
 
-After editing, run `node tools/prerender.js`. It builds `index.html` (English), `ru/index.html` (Russian), `sitemap.xml` and `robots.txt`, so search engines and Telegram previews see the full page without JavaScript. Render runs it on every deploy too, and the GitHub check fails if you forget.
+There is no frontend bundler or framework. Node.js is used for prerendering and validation.
 
-The share picture is `og.png`; edit `tools/og.html` and run `node tools/og.js` to change it.
+## Requirements
+
+- Node.js (current LTS recommended).
+- A browser for local preview.
+
+## Local development
+
+Preview the existing generated site by opening `index.html` in a browser.
+
+After changing `site-data.js` or `src/template.html`, regenerate the pages:
+
+```bash
+node tools/prerender.js
+```
+
+Check the generated pages without rewriting them:
+
+```bash
+node tools/prerender.js --check
+```
+
+Regenerate the social-sharing image when changing its template:
+
+```bash
+node tools/og.js
+```
+
+## Editing content
 
 In `site-data.js`:
 
-- `CONFIG`: site address (`siteUrl`), Telegram username, GitHub, email, Academy address
-- `PROJECTS`: the "Selected work" list (`show: false` hides one)
-- `TEXT`: every sentence on the page, in `en` and `ru`
+- `CONFIG` contains the site URL and public contact/social links.
+- `PROJECTS` contains the selected-work cards; set `show: false` to hide an item.
+- `TEXT.en` and `TEXT.ru` contain the localized copy. Keep the keys aligned in both languages.
 
-Before going live, search for `EDIT` in `site-data.js`:
-- [ ] One-sentence descriptions and real repo links for **BitCollector** and **Alert Bot**
-- [ ] Add a contact email (or leave it empty to hide it)
-- [ ] Confirm you are happy to show the MAS Cake and Afghan students projects
-- [ ] Check the promise "We answer within one working day" (`contact.text`)
+Edit `src/template.html` for layout and `styles.css` for visual styling. Keep project descriptions and links accurate, and do not publish personal contact details unless they are intended to be public.
 
-The brief builder at the top makes a ready-made message and opens a Telegram chat with it.
+## Checks
 
-## Preview
+GitHub Actions validates JavaScript syntax, checks that the English and Russian text keys match, checks template references, and verifies that generated pages are up to date:
 
-Open `index.html` in a browser.
+```bash
+node --check app.js
+node --check site-data.js
+node --check tools/prerender.js
+node tools/prerender.js --check
+```
 
-## Publish on Render
+## Deploy on Render
 
-The repo has a `render.yaml`, so: **New → Blueprint**, pick this repo. Static sites are free on Render and don't sleep.
+The repository includes a Render Blueprint in `render.yaml`. Create a new Blueprint from this repository. The configured build command is:
 
-Or by hand: **New → Static Site**, leave the build command empty (or `echo ok`) and set the publish directory to `.`.
+```bash
+node tools/prerender.js
+```
 
-Domain: **Settings → Custom Domains → mati-tech.info** (and `www.mati-tech.info`), then add the DNS records Render shows at your registrar.
+The generated static files are published from the repository root. Render deployment is configured to wait for the GitHub checks to pass.
 
-Until the Academy has its own domain, set `academyUrl` in `site-data.js` to its `.onrender.com` address.
+For a manually configured Render Static Site, use the same build command and set the publish directory to `.`.
 
-Google and Yandex can read this site, and it loads instantly, unlike the Flutter version.
+## Repository layout
+
+```text
+site-data.js          # localized content, links and project cards
+src/template.html     # shared HTML template
+app.js                # browser interactions
+styles.css            # styles
+tools/prerender.js    # localized HTML + sitemap + robots generator
+tools/og.html         # social image template
+tools/og.js           # social image generator
+.github/workflows/    # repository checks
+render.yaml           # Render Static Site Blueprint
+```
