@@ -10,7 +10,7 @@
 
 window.SITE = {
   CONFIG: {
-    siteUrl: "https://mati-tech-studio-9qcn.onrender.com", // EDIT: change to https://mati-tech.info once the domain points to Render
+    siteUrl: "https://azizlabs.tech",           // main domain (GitHub Pages)
     telegram: "mati_tech_official",          // Telegram username, without @
     github: "https://github.com/mati-tech",
     email: "",                                // EDIT: e.g. "hello@mati-tech.info" — hidden while empty

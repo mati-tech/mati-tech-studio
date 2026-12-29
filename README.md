@@ -60,7 +60,17 @@ node --check tools/prerender.js
 node tools/prerender.js --check
 ```
 
-## Deploy on Render
+## Deploy on GitHub Pages (main site: https://azizlabs.tech)
+
+The live site is served by GitHub Pages from the `main` branch, repository root. Commit the generated pages: run `node tools/prerender.js` after editing `site-data.js` or `src/template.html`. The checks fail if the generated pages are out of date.
+
+- `CNAME` holds the custom domain `azizlabs.tech`.
+- `.nojekyll` makes GitHub publish the files exactly as they are.
+- DNS for `azizlabs.tech` (at the registrar):
+  - four `A` records for `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`;
+  - a `CNAME` record for `www` pointing to `mati-tech.github.io`.
+
+## Deploy on Render (alternative)
 
 The repository includes a Render Blueprint in `render.yaml`. Create a new Blueprint from this repository. The configured build command is:
 
@@ -83,5 +93,6 @@ tools/prerender.js    # localized HTML + sitemap + robots generator
 tools/og.html         # social image template
 tools/og.js           # social image generator
 .github/workflows/    # repository checks
+CNAME                 # GitHub Pages custom domain (azizlabs.tech)
 render.yaml           # Render Static Site Blueprint
 ```
