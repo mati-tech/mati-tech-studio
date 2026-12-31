@@ -49,6 +49,7 @@ function page(lang) {
   html = html.replace(/(<(\w+)\b[^>]*\bdata-i18n="([^"]+)"[^>]*>)([\s\S]*?)(<\/\2>)/g, (_, open, _tag, key, _old, close) => open + esc(t(key)) + close);
   const vars = {
     lang, title: esc(t("meta.title")), description: esc(t("meta.description")), canonical: urls[lang],
+    asset_prefix: lang === "ru" ? ".." : ".", home_href: lang === "ru" ? "../" : "./", ru_href: lang === "ru" ? "./" : "./ru/",
     url_en: urls.en, url_ru: urls.ru, og_locale: lang === "ru" ? "ru_RU" : "en_US", og_image: `${base}/og.png`,
     jsonld, cur_en: lang === "en" ? ' aria-current="true"' : "", cur_ru: lang === "ru" ? ' aria-current="true"' : "",
     aria_what: esc(t("brief.aria.what")), aria_who: esc(t("brief.aria.who")), aria_goal: esc(t("brief.aria.goal")),
