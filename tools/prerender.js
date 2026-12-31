@@ -38,7 +38,7 @@ function page(lang) {
           </li>`).join("") + "\n        ";
 
   const jsonld = JSON.stringify({
-    "@context": "https://schema.org", "@type": "ProfessionalService", name: "azizlabs.tech", url: urls[lang],
+    "@context": "https://schema.org", "@type": "ProfessionalService", name: "Aziz Labs", url: urls[lang],
     description: t("meta.description"), areaServed: "Worldwide", address: { "@type": "PostalAddress", addressLocality: pick(CONFIG.city) },
     sameAs: [CONFIG.github, tg], ...(CONFIG.email ? { email: CONFIG.email } : {}),
   }).replace(/</g, "\\u003c");
