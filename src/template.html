@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="{{asset_prefix}}/styles.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -41,8 +41,8 @@
       </nav>
       <div class="top-actions">
         <div class="lang" role="group" aria-label="Language">
-          <a href="/" hreflang="en" data-lang="en"{{cur_en}}>EN</a>
-          <a href="/ru/" hreflang="ru" data-lang="ru"{{cur_ru}}>RU</a>
+          <a href="{{home_href}}" hreflang="en" data-lang="en"{{cur_en}}>EN</a>
+          <a href="{{ru_href}}" hreflang="ru" data-lang="ru"{{cur_ru}}>RU</a>
         </div>
         <a class="btn btn-small btn-dark tg-link" href="{{tg}}" data-i18n="nav.cta">Start a project</a>
       </div>
@@ -180,7 +180,7 @@
     </div>
   </footer>
 
-  <script src="/site-data.js"></script>
-  <script src="/app.js"></script>
+  <script src="{{asset_prefix}}/site-data.js"></script>
+  <script src="{{asset_prefix}}/app.js"></script>
 </body>
 </html>
