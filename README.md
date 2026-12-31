@@ -1,6 +1,6 @@
-# azizlabs.tech Studio website
+# Aziz Labs Studio website
 
-A bilingual (English and Russian) static website for the azizlabs.tech software studio. The site uses plain HTML, CSS and JavaScript; a small Node.js prerendering script generates crawlable pages and metadata before deployment.
+A bilingual (English and Russian) static website for the Aziz Labs software studio. The site uses plain HTML, CSS and JavaScript; a small Node.js prerendering script generates crawlable pages and metadata before deployment.
 
 ## How it works
 
@@ -64,9 +64,9 @@ node tools/prerender.js --check
 
 The live site is served by GitHub Pages from the `main` branch, repository root. Commit the generated pages: run `node tools/prerender.js` after editing `site-data.js` or `src/template.html`. The checks fail if the generated pages are out of date.
 
-- `CNAME` holds the custom domain `azizlabs.tech`.
+- `CNAME` holds the custom domain `Aziz Labs`.
 - `.nojekyll` makes GitHub publish the files exactly as they are.
-- DNS for `azizlabs.tech` (at the registrar):
+- DNS for `Aziz Labs` (at the registrar):
   - four `A` records for `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`;
   - a `CNAME` record for `www` pointing to `azizlabs.tech.github.io`.
 
@@ -93,6 +93,6 @@ tools/prerender.js    # localized HTML + sitemap + robots generator
 tools/og.html         # social image template
 tools/og.js           # social image generator
 .github/workflows/    # repository checks
-CNAME                 # GitHub Pages custom domain (azizlabs.tech)
+CNAME                 # GitHub Pages custom domain (Aziz Labs)
 render.yaml           # Render Static Site Blueprint
 ```
