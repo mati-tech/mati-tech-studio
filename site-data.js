@@ -1,5 +1,5 @@
 /*
- * azizlabs.tech Studio — everything you are likely to edit lives in this file.
+ * Aziz Labs Studio — everything you are likely to edit lives in this file.
  *
  *  - CONFIG:   contact links and the Academy address
  *  - PROJECTS: the "Work" section (set show:false to hide a project)
@@ -14,7 +14,7 @@ window.SITE = {
     telegram: "mati_tech_official",          // Telegram username, without @
     github: "https://github.com/mati-tech",
     email: "",                                // EDIT: e.g. "hello@azizlabs.tech" — hidden while empty
-    academyUrl: "https://mati-tech-academy-gt2f.onrender.com", // update only after education.azizlabs.tech is configured to point to Render
+    academyUrl: "https://mati-tech-academy-gt2f.onrender.com", // update only after education.Aziz Labs is configured to point to Render
     city: { en: "Moscow", ru: "Москва" },
   },
 
@@ -78,8 +78,8 @@ window.SITE = {
 
   TEXT: {
     en: {
-      "meta.title": "azizlabs.tech — software built to order",
-      "meta.description": "azizlabs.tech builds websites, mobile apps, Telegram bots, backends and ML models to order. Based in Moscow, working worldwide.",
+      "meta.title": "Aziz Labs — software built to order",
+      "meta.description": "Aziz Labs builds websites, mobile apps, Telegram bots, backends and ML models to order. Based in Moscow, working worldwide.",
       "nav.services": "Services",
       "nav.work": "Work",
       "nav.process": "How we work",
@@ -120,7 +120,7 @@ window.SITE = {
       "brief.step1": "A 20-minute call to understand the task",
       "brief.step2": "A written scope with price and dates",
       "brief.step3": "Weekly demos while we build",
-      "brief.message": "Hello azizlabs.tech! We need {what} for {who} that {goal}.",
+      "brief.message": "Hello Aziz Labs! We need {what} for {who} that {goal}.",
       "services.title": "What we build",
       "services.lead": "One team for the whole product: design, code, launch and the fixes that come after.",
       "s.web.t": "Websites and web apps",
@@ -157,7 +157,7 @@ window.SITE = {
       "e3.d": "A set number of hours each month for updates, fixes and new features.",
       "eng.cta": "Ask for a quote",
       "academy.title": "Want to build software yourself?",
-      "academy.text": "azizlabs.tech Academy teaches the tech industry from scratch: programming, real projects and preparing for your first job. Our best students join studio projects.",
+      "academy.text": "Aziz Labs Academy teaches the tech industry from scratch: programming, real projects and preparing for your first job. Our best students join studio projects.",
       "academy.cta": "Visit the Academy",
       "faq.title": "Questions clients ask",
       "q1": "How much does a project cost?",
@@ -171,12 +171,12 @@ window.SITE = {
       "contact.title": "Tell us what you want to build",
       "contact.text": "Write to us on Telegram. We answer within one working day.",
       "contact.tg": "Write on Telegram",
-      "footer.rights": "azizlabs.tech studio",
+      "footer.rights": "Aziz Labs studio",
     },
 
     ru: {
-      "meta.title": "azizlabs.tech — разработка программ на заказ",
-      "meta.description": "azizlabs.tech разрабатывает сайты, мобильные приложения, Telegram-ботов, бэкенды и ML-модели на заказ. Москва и удалённо.",
+      "meta.title": "Aziz Labs — разработка программ на заказ",
+      "meta.description": "Aziz Labs разрабатывает сайты, мобильные приложения, Telegram-ботов, бэкенды и ML-модели на заказ. Москва и удалённо.",
       "nav.services": "Услуги",
       "nav.work": "Проекты",
       "nav.process": "Как мы работаем",
@@ -217,7 +217,7 @@ window.SITE = {
       "brief.step1": "Созвон на 20 минут, чтобы понять задачу",
       "brief.step2": "Письменный план с ценой и сроками",
       "brief.step3": "Демо каждую неделю во время работы",
-      "brief.message": "Здравствуйте, azizlabs.tech! Нам нужен {what} для {who}, который {goal}.",
+      "brief.message": "Здравствуйте, Aziz Labs! Нам нужен {what} для {who}, который {goal}.",
       "services.title": "Что мы делаем",
       "services.lead": "Одна команда на весь продукт: дизайн, код, запуск и доработки после него.",
       "s.web.t": "Сайты и веб-приложения",
@@ -254,7 +254,7 @@ window.SITE = {
       "e3.d": "Фиксированное число часов в месяц на обновления, исправления и новые функции.",
       "eng.cta": "Запросить смету",
       "academy.title": "Хотите сами создавать программы?",
-      "academy.text": "Академия azizlabs.tech учит IT с нуля: программирование, реальные проекты и подготовка к первой работе. Лучшие студенты участвуют в проектах студии.",
+      "academy.text": "Академия Aziz Labs учит IT с нуля: программирование, реальные проекты и подготовка к первой работе. Лучшие студенты участвуют в проектах студии.",
       "academy.cta": "Перейти в Академию",
       "faq.title": "Частые вопросы",
       "q1": "Сколько стоит проект?",
@@ -268,7 +268,7 @@ window.SITE = {
       "contact.title": "Расскажите, что вы хотите сделать",
       "contact.text": "Напишите нам в Telegram. Отвечаем в течение одного рабочего дня.",
       "contact.tg": "Написать в Telegram",
-      "footer.rights": "студия azizlabs.tech",
+      "footer.rights": "студия Aziz Labs",
     },
   },
 };
