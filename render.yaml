@@ -1,7 +1,7 @@
 # Render Blueprint: New → Blueprint → pick this repo. Static sites are free on Render.
 services:
   - type: web
-    name: mati-tech-studio
+    name: azizlabs-studio
     runtime: static
     autoDeployTrigger: checksPass     # deploy only after the GitHub checks pass
     buildCommand: node tools/prerender.js   # builds / and /ru/ pages, sitemap.xml and robots.txt

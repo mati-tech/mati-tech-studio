@@ -1,6 +1,6 @@
-# mati-tech Studio website
+# azizlabs.tech Studio website
 
-A bilingual (English and Russian) static website for the mati-tech software studio. The site uses plain HTML, CSS and JavaScript; a small Node.js prerendering script generates crawlable pages and metadata before deployment.
+A bilingual (English and Russian) static website for the azizlabs.tech software studio. The site uses plain HTML, CSS and JavaScript; a small Node.js prerendering script generates crawlable pages and metadata before deployment.
 
 ## How it works
 
@@ -68,7 +68,7 @@ The live site is served by GitHub Pages from the `main` branch, repository root.
 - `.nojekyll` makes GitHub publish the files exactly as they are.
 - DNS for `azizlabs.tech` (at the registrar):
   - four `A` records for `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`;
-  - a `CNAME` record for `www` pointing to `mati-tech.github.io`.
+  - a `CNAME` record for `www` pointing to `azizlabs.tech.github.io`.
 
 ## Deploy on Render (alternative)
 
