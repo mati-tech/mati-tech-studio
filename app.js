@@ -1,4 +1,4 @@
-/* azizlabs.tech Studio — language switch, brief builder, work list. No dependencies. */
+/* Aziz Labs Studio — language switch, brief builder, work list. No dependencies. */
 (function () {
   const { CONFIG, PROJECTS, TEXT } = window.SITE;
   const $ = (s) => document.querySelector(s);
