@@ -60,15 +60,15 @@ node --check tools/prerender.js
 node tools/prerender.js --check
 ```
 
-## Deploy on GitHub Pages (main site: https://azizlabs.tech)
+## Deploy on GitHub Pages (custom domain: https://founder.azizlabs.tech)
 
-The live site is served by GitHub Pages from the `main` branch, repository root. Commit the generated pages: run `node tools/prerender.js` after editing `site-data.js` or `src/template.html`. The checks fail if the generated pages are out of date.
+GitHub Actions builds and publishes the static site to GitHub Pages whenever changes are pushed to `main`. The workflow runs `node tools/prerender.js` before deployment.
 
-- `CNAME` holds the custom domain `azizlabs.tech`.
+- `CNAME` holds the custom domain `founder.azizlabs.tech`.
 - `.nojekyll` makes GitHub publish the files exactly as they are.
 - DNS for `azizlabs.tech` (at the registrar):
   - four `A` records for `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`;
-  - a `CNAME` record for `www` pointing to `mati-tech.github.io`.
+  - a `CNAME` record for `founder` pointing to `mati-tech.github.io`.
 
 ## Deploy on Render (alternative)
 
