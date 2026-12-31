@@ -10,7 +10,7 @@
 
 window.SITE = {
   CONFIG: {
-    siteUrl: "https://azizlabs.tech",           // main domain (GitHub Pages)
+    siteUrl: "https://studio.azizlabs.tech",           // main domain (GitHub Pages)
     telegram: "mati_tech_official",          // Telegram username, without @
     github: "https://github.com/mati-tech",
     email: "",                                // EDIT: e.g. "hello@azizlabs.tech" — hidden while empty
